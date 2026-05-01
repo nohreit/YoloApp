@@ -2,7 +2,8 @@
 <network-security-config>
     <!-- Allow cleartext for local / dev servers -->
     <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">10.0.0.10</domain>
+        <domain includeSubdomains="true">54.173.133.255</domain>
+<!--        <domain includeSubdomains="true">10.0.0.10</domain>-->
         <!-- Or just use "*" during dev: -->
         <!--        <domain includeSubdomains="true">localhost</domain>-->
     </domain-config>

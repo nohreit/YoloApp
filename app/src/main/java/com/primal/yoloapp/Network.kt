@@ -20,7 +20,7 @@ import org.json.JSONObject
 private val httpClient: OkHttpClient by lazy { OkHttpClient() }
 
 // 🔧 Change this to your YOLOv8n server URL
-private const val YOLO_SERVER_URL = "http://10.0.0.10:7860/infer"
+private const val YOLO_SERVER_URL = "http://54.173.133.255:7860/infer"
 
 fun uploadImageToServer(context: Context, uri: Uri) {
     val contentResolver = context.contentResolver
